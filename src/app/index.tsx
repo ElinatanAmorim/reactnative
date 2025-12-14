@@ -14,7 +14,8 @@ export default function TelaInicial() {
       <View style={styles.container}>
         <View style={styles.footer}>
           <Button
-            onPress={() => router.push("/login")} width="90%"
+            onPress={() => router.push("/login")}
+            width="70%"
           />
         </View>
       </View>
@@ -28,15 +29,17 @@ const styles = StyleSheet.create({
   },
   container: {
     flex: 1,
-    padding: 32,
-    justifyContent: "flex-end",
+    justifyContent: "center",
   },
   footer: {
+    position: "absolute",
+    bottom: 140, // distância do fundo
     width: "100%",
     marginBottom: 100,
     alignItems: "center",
   },
 });
+
 //<Button onPress={() => console.log("Ir para login")} /> no terminal aparece o log
 //<Button onPress={() => {}} width="90%" />
 //<Button onPress={() => alert("Cliquei no botão")} /> se eu quiser testar o botão
